@@ -8,6 +8,8 @@
   <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="typescript" width="40" height="40"/> 
   <img src="https://github.com/devicons/devicon/blob/master/icons/webpack/webpack-original.svg" alt="webpack" width="40" height="40"/>
   <img src="https://www.vectorlogo.zone/logos/docker/docker-tile.svg" alt="docker" width="40" height="40"/> 
+  <img src="https://thesvg.org/icons/claude-code/color.svg" alt="claude" width="40" height="40"/> 
+  <img src="https://thesvg.org/icons/openai-legacy/light.svg" alt="codex" width="40" height="40"/> 
 </p>
  <!-- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/>  -->
  <!-- <img src="https://www.vectorlogo.zone/logos/reactjs/reactjs-icon.svg" alt="react" width="40" height="40"/>  -->
